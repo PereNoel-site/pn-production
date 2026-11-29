@@ -3,69 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PN Production devient Plan Naturel | Plans de camping illustrés</title>
-<meta name="description" content="PN Production s'appelle désormais Plan Naturel : création de plans de camping 2D et 3D, signalétique et sites internet pour campings, villages vacances et aires de loisirs.">
+<title>Studio Émoi</title>
+<meta name="description" content="Studio Émoi : deux comédiens créent des publicités et de la communication basées sur l'émotion, pour toutes les marques.">
 <link rel="canonical" href="https://pnproduction.fr/">
-<meta property="og:title" content="PN Production devient Plan Naturel">
-<meta property="og:description" content="Plans de camping illustrés, signalétique et sites web pour l'hôtellerie de plein air.">
+<meta property="og:title" content="Studio Émoi">
+<meta property="og:description" content="Des marques qui font rire, pleurer, rêver, vibrer.">
 <meta property="og:url" content="https://pnproduction.fr/">
+<meta property="og:image" content="https://pnproduction.fr/img/antoine-main.jpg">
 <meta property="og:type" content="website">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"PN Production","alternateName":"Plan Naturel","url":"https://pnproduction.fr/","sameAs":["https://plannaturel.fr/"],"email":"contact@plannaturel.fr","description":"Ancien nom de Plan Naturel, studio de création de plans de camping, signalétique et sites internet."}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fdfcfa;--surface:#f6f4ef;--text:#3b362e;--muted:#6f675b;--accent:#b37c55}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Times New Roman",serif}
-a{color:var(--accent)}
-.wrap{max-width:760px;margin:0 auto;padding:0 22px}
-header{padding:64px 0 36px;border-bottom:1px solid #e8e3d9}
-.tag{font:600 12px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-h1{font-size:2.3rem;line-height:1.2;margin:14px 0 16px;font-weight:normal}
-h2{font-size:1.4rem;font-weight:normal;margin:44px 0 10px}
-.lead{font-size:1.15rem;color:var(--muted)}
-.btn{display:inline-block;margin-top:18px;padding:13px 24px;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;font:600 15px system-ui,sans-serif}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
-.card{background:var(--surface);border-radius:14px;padding:18px 20px}
-.card a{font:600 15px system-ui,sans-serif;text-decoration:none}
-.card p{margin:6px 0 0;font-size:15px;color:var(--muted)}
-@media(max-width:640px){.grid{grid-template-columns:1fr}}
-footer{margin:60px 0 0;padding:28px 0 40px;border-top:1px solid #e8e3d9;font:14px system-ui,sans-serif;color:var(--muted)}
+/* Idée : une seule page sombre, un mot d'émotion géant qui change la couleur du monde. Arches photo, grain, défilement continu. */
+:root{
+  --ink:#0E0D12;
+  --ink-2:#18161F;
+  --paper:#F5EFE6;
+  --mute:#A9A3B3;
+  --accent:#FFC93C;
+  --display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --serif:'Instrument Serif','Times New Roman',serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:var(--display);font-size:18px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:50;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+em,.serif{font-family:var(--serif);font-style:italic;font-weight:400}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--ink) 80%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--accent);display:inline-block;transition:background .6s}
+nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav ul a:hover{color:var(--paper)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--ink);font-weight:600;text-decoration:none;padding:13px 24px;border-radius:999px;font-size:16px;transition:transform .2s,background .6s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn.ghost{background:transparent;color:var(--paper);border:1.5px solid #ffffff40}
+.btn.ghost:hover{border-color:var(--paper)}
+@media(max-width:760px){nav ul{display:none}}
+
+/* HERO */
+.hero{position:relative;padding:72px 0 56px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;width:760px;height:760px;right:-220px;top:-160px;border-radius:50%;background:radial-gradient(circle at 40% 40%,var(--accent),transparent 65%);opacity:.38;filter:blur(30px);transition:background .8s}
+.tag{display:inline-flex;gap:10px;align-items:center;border:1px solid #ffffff2e;border-radius:999px;padding:7px 16px;font-size:14px;color:var(--mute);margin-bottom:28px}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--accent);transition:background .6s}
+h1{font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(46px,9.4vw,142px);text-wrap:balance}
+h1 .pre{display:block}
+.words{display:grid;margin-top:.04em}
+.words span{grid-area:1/1;font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--c);opacity:0;transform:translateY(40%) rotate(2deg);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);line-height:1.02}
+.words span.on{opacity:1;transform:none}
+.hero-foot{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:flex-end;justify-content:space-between;margin-top:48px}
+.hero-foot p{max-width:46ch;font-size:clamp(18px,2vw,22px);color:#E5DED3}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* MARQUEE */
+.marq{border-block:1px solid #ffffff1f;overflow:hidden;background:var(--accent);color:var(--ink);transition:background .6s}
+.marq div{display:flex;width:max-content;animation:slide 36s linear infinite}
+.marq span{font-weight:800;font-size:clamp(22px,3.4vw,40px);letter-spacing:-.03em;padding:14px 26px;white-space:nowrap}
+.marq span:nth-child(even){font-family:var(--serif);font-style:italic;font-weight:400}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:clamp(72px,10vw,140px) 0}
+.eyebrow{font-size:14px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+h2{font-weight:800;letter-spacing:-.04em;line-height:.98;font-size:clamp(36px,6vw,84px);text-wrap:balance}
+h2 em{color:var(--accent);transition:color .6s}
+
+/* MANIFESTE */
+.manif{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.manif p{font-size:clamp(18px,1.8vw,21px);color:#DDD6CB;margin-bottom:20px;max-width:56ch}
+.manif p strong{color:var(--paper)}
+@media(max-width:860px){.manif{grid-template-columns:1fr;gap:28px}}
+
+/* OFFRES */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.card{background:var(--ink-2);border:1px solid #ffffff17;border-radius:28px;padding:30px 28px 34px;display:flex;flex-direction:column;gap:14px;min-height:300px;transition:transform .3s,border-color .3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--c)}
+.card .n{font-family:var(--serif);font-style:italic;font-size:46px;color:var(--c);line-height:1}
+.card h3{font-size:26px;letter-spacing:-.03em;line-height:1.05}
+.card p{color:var(--mute);font-size:16.5px}
+.card .em{margin-top:auto;font-size:14px;color:var(--c);display:flex;gap:8px;align-items:center}
+.card .em::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.card{min-height:0}}
+
+/* DUO */
+.duo{background:var(--paper);color:var(--ink)}
+.duo h2 em{color:#E0345B}
+.duo .eyebrow{color:#6b6574}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,4vw,56px);margin-top:56px}
+.person{display:flex;flex-direction:column;gap:20px}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;position:relative;background:linear-gradient(160deg,var(--a),var(--b));display:grid;place-items:center}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arch .ph{font-family:var(--serif);font-style:italic;font-size:clamp(80px,16vw,220px);color:#ffffffcc;line-height:1;text-align:center}
+.arch small{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ffffffa8}
+.person:nth-child(2){margin-top:clamp(0px,6vw,80px)}
+.person h3{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.04em;line-height:1}
+.person p{color:#4a4553;max-width:44ch;font-size:17px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{border:1.5px solid #0e0d1229;border-radius:999px;padding:5px 14px;font-size:14px}
+.person a.ig{font-weight:600;text-decoration:none;border-bottom:2px solid #E0345B;width:fit-content;padding-bottom:2px}
+@media(max-width:620px){.people{grid-template-columns:1fr}.person:nth-child(2){margin-top:0}}
+
+/* VISAGES */
+.faces{padding-bottom:clamp(40px,6vw,80px)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px max(16px,calc((100% - 1180px)/2)) 12px;scroll-padding-inline:max(16px,calc((100% - 1180px)/2))}
+.strip figure{flex:0 0 min(300px,72vw);min-width:0;scroll-snap-align:start;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;background:var(--ink-2)}
+.strip figure:nth-child(even){margin-top:36px}
+.strip img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;transition:transform .6s}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(transparent,#0E0D12e6);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.strip figcaption b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:30px;color:var(--c);line-height:1}
+.strip figcaption span{font-size:13px;color:#ffffffb0}
+.strip::-webkit-scrollbar{height:6px}.strip::-webkit-scrollbar-thumb{background:#ffffff30;border-radius:6px}
+
+/* COMMUNAUTE */
+.comm{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,6vw,90px);align-items:center}
+.big{font-weight:800;letter-spacing:-.06em;line-height:.8;font-size:clamp(90px,19vw,280px);color:var(--accent);transition:color .6s}
+.big sup{font-size:.28em;letter-spacing:-.02em;vertical-align:top;margin-left:.1em}
+.comm p{font-size:clamp(18px,2vw,23px);color:#E5DED3;max-width:46ch;margin-bottom:24px}
+@media(max-width:760px){.comm{grid-template-columns:1fr}}
+
+/* PROCESS */
+.steps{list-style:none;margin-top:56px;border-top:1px solid #ffffff22}
+.steps li{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:24px;padding:30px 0;border-bottom:1px solid #ffffff22;align-items:baseline}
+.steps .k{font-family:var(--serif);font-style:italic;font-size:44px;color:var(--accent);line-height:1;transition:color .6s}
+.steps h3{font-size:clamp(24px,3vw,38px);letter-spacing:-.035em}
+.steps p{color:var(--mute)}
+@media(max-width:760px){.steps li{grid-template-columns:56px 1fr;gap:6px 16px}.steps p{grid-column:2}}
+
+/* CONTACT */
+.contact{text-align:center;position:relative;overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:auto 0 -40% 0;height:80%;z-index:-1;background:radial-gradient(ellipse at 50% 100%,var(--accent),transparent 65%);opacity:.34;transition:background .8s}
+.contact h2{font-size:clamp(44px,9vw,130px);margin-bottom:28px}
+.contact p{max-width:48ch;margin:0 auto 36px;color:#E5DED3;font-size:clamp(18px,2vw,22px)}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid #ffffff1c;padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media(prefers-reduced-motion:reduce){.marq div{animation:none}*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<div class="tag">PN Production</div>
-<h1>PN Production s'appelle désormais Plan Naturel</h1>
-<p class="lead">Même équipe, même savoir-faire, un nouveau nom. Nous dessinons des plans de camping clairs et illustrés à la main, pour un accueil qui se lit d'un regard.</p>
-<a class="btn" href="https://plannaturel.fr/">Découvrir plannaturel.fr</a>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>Studio Émoi</a>
+    <ul>
+      <li><a href="#manifeste">Manifeste</a></li>
+      <li><a href="#offres">Ce qu'on fait</a></li>
+      <li><a href="#duo">Le duo</a></li>
+      <li><a href="#emotions">Émotions</a></li>
+      <li><a href="#communaute">Communauté</a></li>
+    </ul>
+    <a class="btn" href="#contact">Parlons de votre marque</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="tag"><b></b>Deux comédiens, une agence d'émotions</div>
+    <h1>
+      <span class="pre">Des marques qui font</span>
+      <span class="words" aria-live="off">
+        <span class="on" style="--c:#FFC93C">rire.</span>
+        <span style="--c:#FF8FB1">pleurer.</span>
+        <span style="--c:#9C86FF">rêver.</span>
+        <span style="--c:#FF5A47">vibrer.</span>
+        <span style="--c:#3DDC97">sourire.</span>
+        <span style="--c:#FFA45C">se souvenir.</span>
+      </span>
+    </h1>
+    <div class="hero-foot">
+      <p>Pubs, contenus et campagnes pensés par deux comédiens. On joue l'émotion juste, devant la caméra comme derrière, pour n'importe quelle marque.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Lancer un projet</a>
+        <a class="btn ghost" href="#offres">Voir ce qu'on fait</a>
+      </div>
+    </div>
+  </div>
 </header>
 
-<h2>Ce que nous faisons pour les campings</h2>
-<p>Plan Naturel accompagne les campings indépendants, les groupes, les villages vacances et les aires de camping-car. Le cœur de notre travail, c'est la <a href="https://plannaturel.fr/plan-camping.html">création de plans de camping</a> sur mesure, du relevé jusqu'aux fichiers prêts à imprimer.</p>
-<div class="grid">
-<div class="card"><a href="https://plannaturel.fr/plan-2d-camping.html">Plan 2D de camping</a><p>Allées, emplacements numérotés, bâtiments et services, lisibles au premier coup d'œil.</p></div>
-<div class="card"><a href="https://plannaturel.fr/plan-3d-camping.html">Plan 3D illustré</a><p>Une vue en volume avec végétation et reliefs, idéale pour l'affiche d'entrée.</p></div>
-<div class="card"><a href="https://plannaturel.fr/plan-interactif-camping.html">Plan interactif</a><p>Un plan zoomable et cliquable, intégré à votre site internet.</p></div>
-<div class="card"><a href="https://plannaturel.fr/plan-evacuation-camping.html">Plan d'évacuation</a><p>Une signalétique de sécurité normalisée et multilingue.</p></div>
-<div class="card"><a href="https://plannaturel.fr/plan-aquarelle.html">Plan aquarelle</a><p>Un plan peint à la main, pour une affiche ou un livret qui a du caractère.</p></div>
-<div class="card"><a href="https://plannaturel.fr/abonnement-plan-camping.html">Abonnement et mises à jour</a><p>Votre plan suit chaque saison : nouveaux hébergements, renumérotation.</p></div>
+<div class="marq" aria-hidden="true">
+  <div>
+    <span>Toutes les marques</span><span>toutes les émotions</span><span>Publicité</span><span>réseaux sociaux</span><span>Film de marque</span><span>voix</span><span>Campagne</span><span>incarnation</span>
+    <span>Toutes les marques</span><span>toutes les émotions</span><span>Publicité</span><span>réseaux sociaux</span><span>Film de marque</span><span>voix</span><span>Campagne</span><span>incarnation</span>
+  </div>
 </div>
 
-<h2>Signalétique et site internet</h2>
-<p>Après le plan, nous prolongeons l'identité du camping sur le terrain avec des <a href="https://plannaturel.fr/panneaux-signaletique-camping.html">panneaux et une signalétique de camping</a> fabriqués et livrés : accueil, directions, sanitaires, piscine. Nous réalisons aussi la <a href="https://plannaturel.fr/creation-site-internet-camping.html">création de sites internet pour campings</a>, pensés pour la réservation et le référencement.</p>
+<section id="manifeste">
+  <div class="wrap manif">
+    <div>
+      <div class="eyebrow">Manifeste</div>
+      <h2>Une pub qu'on ressent, c'est une pub <em>qu'on retient.</em></h2>
+    </div>
+    <div>
+      <p>Les gens oublient les arguments. Ils gardent <strong>ce qu'ils ont ressenti</strong>. Notre métier de comédiens, c'est exactement ça : trouver le geste, le regard, la pause qui touche.</p>
+      <p>On met ce savoir-faire au service des marques. Une boisson, une banque, une application, un restaurant de quartier : <strong>on prend tout</strong>, parce que chaque marque a une émotion à raconter.</p>
+      <p>Nous sommes deux, jeunes, joueurs, et suivis par une vraie communauté. Vos messages arrivent dans des mains qui savent parler à des humains.</p>
+    </div>
+  </div>
+</section>
 
-<h2>Quelques réalisations</h2>
-<p>Parmi nos plans récents : le <a href="https://plannaturel.fr/plan-camping-le-jard.html">Yelloh! Village Le Jard</a> et ses plus de 800 emplacements, le <a href="https://plannaturel.fr/plan-camping-les-varennes.html">Camping Les Varennes</a> ou le <a href="https://plannaturel.fr/plan-camping-bois-soleil.html">Camping Bois Soleil</a>. Toutes nos créations sont visibles sur la page <a href="https://plannaturel.fr/realisations.html">réalisations de Plan Naturel</a>.</p>
+<section id="offres" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Ce qu'on fait</div>
+    <h2>Six façons de <em>vous faire ressentir.</em></h2>
+    <div class="grid">
+      <article class="card" style="--c:#FFC93C"><div class="n">01</div><h3>Publicités &amp; films de marque</h3><p>Écriture, jeu et réalisation légère de spots courts qui racontent une vraie histoire en quelques secondes.</p><div class="em">Joie</div></article>
+      <article class="card" style="--c:#FF8FB1"><div class="n">02</div><h3>Contenus réseaux sociaux</h3><p>Reels, TikTok, sketchs de marque. Un ton humain, un rythme natif, publiés aussi sur notre communauté.</p><div class="em">Tendresse</div></article>
+      <article class="card" style="--c:#9C86FF"><div class="n">03</div><h3>Incarnation &amp; ambassade</h3><p>Nous devenons le visage de votre marque le temps d'une campagne, face caméra ou en live.</p><div class="em">Rêve</div></article>
+      <article class="card" style="--c:#FF5A47"><div class="n">04</div><h3>Voix &amp; narration</h3><p>Voix off, doublage, personnages sonores. Une voix qui donne de la chair à vos mots.</p><div class="em">Vibration</div></article>
+      <article class="card" style="--c:#3DDC97"><div class="n">05</div><h3>Campagnes clé en main</h3><p>De l'idée au tournage, on conçoit un dispositif émotionnel complet, cohérent sur tous vos canaux.</p><div class="em">Sourire</div></article>
+      <article class="card" style="--c:#FFA45C"><div class="n">06</div><h3>Événements &amp; activations</h3><p>Lancements, stands, soirées de marque : on anime, on joue, on crée le souvenir.</p><div class="em">Souvenir</div></article>
+    </div>
+  </div>
+</section>
 
-<h2>Un projet de plan ?</h2>
-<p>Consultez nos <a href="https://plannaturel.fr/tarifs.html">tarifs de plans de camping</a> ou faites directement une <a href="https://plannaturel.fr/devis.html">demande de devis</a>. Nous répondons sous 48 heures.</p>
-<a class="btn" href="https://plannaturel.fr/devis.html">Demander un devis</a>
+<section class="duo" id="duo">
+  <div class="wrap">
+    <div class="eyebrow">Le duo</div>
+    <h2>Deux comédiens. <em>Une seule émotion à la fois.</em></h2>
+    <div class="people">
+      <div class="person">
+        <div class="arch" style="--a:#FF8FB1;--b:#9C86FF" id="photo-pn">
+          <img src="img/pn-main.jpg" alt="Portrait de Pierre-Nicolas" style="object-position:50% 22%">
+        </div>
+        <h3>Pierre-Nicolas</h3>
+        <div class="chips"><span>Comédien</span><span>Paris</span><span>Cinéma &amp; théâtre</span></div>
+        <p>Formé au Cours Peyran-Lacroix, il joue au cinéma, au théâtre et monte ses propres projets. Il apporte la précision du jeu et le sens de la scène.</p>
+        <a class="ig" href="https://pierrenicolasmarton.myportfolio.com" target="_blank" rel="noopener">Voir son portfolio</a>
+      </div>
+      <div class="person">
+        <div class="arch" style="--a:#FFC93C;--b:#FF5A47" id="photo-antoine">
+          <img src="img/antoine-main.jpg" alt="Portrait d'Antoine" style="object-position:50% 20%">
+        </div>
+        <h3>Antoine</h3>
+        <div class="chips"><span>Comédien</span><span>Créateur de contenu</span><span>+30 000 abonnés</span></div>
+        <p>Il fait vivre une communauté de plus de 30 000 personnes sur Instagram. Il apporte l'énergie, le ton juste et le lien direct avec le public.</p>
+        <a class="ig" href="https://www.instagram.com/la_mums/" target="_blank" rel="noopener">@la_mums sur Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faces" id="emotions">
+  <div class="wrap">
+    <div class="eyebrow">Notre matière première</div>
+    <h2>Six visages, <em>six émotions.</em></h2>
+  </div>
+  <div class="strip" id="strip">
+    <figure style="--c:#FFC93C"><img src="img/antoine-joie.jpg" alt="Antoine, joie" loading="lazy"><figcaption><b>Joie</b><span>Antoine</span></figcaption></figure>
+    <figure style="--c:#FF8FB1"><img src="img/pn-sourire.jpg" alt="Pierre-Nicolas, sourire" loading="lazy"><figcaption><b>Tendresse</b><span>Pierre-Nicolas</span></figcaption></figure>
+    <figure style="--c:#FF5A47"><img src="img/antoine-peur.jpg" alt="Antoine, inquiétude" loading="lazy"><figcaption><b>Peur</b><span>Antoine</span></figcaption></figure>
+    <figure style="--c:#9C86FF"><img src="img/pn-reve.jpg" alt="Pierre-Nicolas, rêverie" loading="lazy"><figcaption><b>Rêve</b><span>Pierre-Nicolas</span></figcaption></figure>
+    <figure style="--c:#3DDC97"><img src="img/antoine-rire.jpg" alt="Antoine, complicité" loading="lazy"><figcaption><b>Complicité</b><span>Antoine</span></figcaption></figure>
+    <figure style="--c:#FFA45C"><img src="img/pn-grave.jpg" alt="Pierre-Nicolas, gravité" loading="lazy"><figcaption><b>Gravité</b><span>Pierre-Nicolas</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="communaute">
+  <div class="wrap comm">
+    <div class="big">30K<sup>+</sup></div>
+    <div>
+      <div class="eyebrow">Communauté</div>
+      <h2 style="font-size:clamp(32px,4.6vw,64px);margin-bottom:22px">Une audience qui <em>répond présent.</em></h2>
+      <p>Plus de 30 000 abonnés suivent Antoine et réagissent à ses contenus. Quand une marque s'associe à notre duo, son message arrive devant un public déjà attentif et engagé.</p>
+      <a class="btn ghost" href="https://www.instagram.com/la_mums/" target="_blank" rel="noopener">Voir la communauté ↗</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="methode">
+  <div class="wrap">
+    <div class="eyebrow">Méthode</div>
+    <h2>De votre brief à <em>l'émotion publiée.</em></h2>
+    <ol class="steps">
+      <li><div class="k">1</div><h3>On écoute la marque</h3><p>Votre histoire, votre cible, ce que vous voulez que les gens ressentent en voyant votre nom.</p></li>
+      <li><div class="k">2</div><h3>On écrit et on joue</h3><p>Idée, scénario, casting interne : nous interprétons les premières pistes pour vous les faire vivre avant de tourner.</p></li>
+      <li><div class="k">3</div><h3>On tourne et on diffuse</h3><p>Production légère et rapide, publication sur vos canaux et, si vous le souhaitez, sur notre communauté.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Quelle émotion pour <em>votre marque ?</em></h2>
+    <p>Écrivez-nous quelques lignes sur votre projet. On vous répond avec une première idée.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.instagram.com/la_mums/" target="_blank" rel="noopener">Nous écrire sur Instagram ↗</a>
+      <a class="btn ghost" href="https://pierrenicolasmarton.myportfolio.com" target="_blank" rel="noopener">Portfolio Pierre-Nicolas ↗</a>
+    </div>
+  </div>
+</section>
 
 <footer>
-PN Production est l'ancien nom de <a href="https://plannaturel.fr/">Plan Naturel</a>, plans de camping, signalétique et sites web. Contact : <a href="mailto:contact@plannaturel.fr">contact@plannaturel.fr</a>
+  <div class="wrap"><span>© 2026 Studio Émoi</span><span>Fait avec émotion à Paris</span></div>
 </footer>
-</div>
+
+<script>
+(function(){
+  var words=[].slice.call(document.querySelectorAll('.words span'));
+  var root=document.documentElement;
+  var i=0;
+  function paint(c){root.style.setProperty('--accent',c)}
+  function show(n){
+    words.forEach(function(w,k){w.classList.toggle('on',k===n)});
+    paint(getComputedStyle(words[n]).getPropertyValue('--c').trim());
+  }
+  show(0);
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){i=(i+1)%words.length;show(i)},2600);
+  }
+})();
+</script>
 </body>
 </html>
